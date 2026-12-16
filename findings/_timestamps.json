@@ -236,6 +236,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "asteroid-10757-1990-sf3-binary-candidate": {
+      "at": "2026-12-16T20:20:57Z",
+      "sha": "0da133d"
+    },
     "asteroid-area-to-mass-census-2026": {
       "at": "2026-12-13T16:29:37Z",
       "sha": "66e1607"
@@ -2416,6 +2420,10 @@
       "at": "2026-12-15T22:33:54Z",
       "sha": "6899a4e"
     },
+    "jwst-miri-bd05-4868-ab-archival-reanalysis": {
+      "at": "2026-12-16T20:21:06Z",
+      "sha": "5a1326c"
+    },
     "jwst-nircam-goods-s-37617": {
       "at": "2026-12-15T05:17:48Z",
       "sha": "bb3f6ba"
@@ -4088,6 +4096,10 @@
       "at": "2026-12-13T14:20:35Z",
       "sha": "b176570"
     },
+    "tess-galah-ucac4-301-056063-roap": {
+      "at": "2026-12-16T20:19:35Z",
+      "sha": "aa5c9e4"
+    },
     "tess-k2-flare-biofluorescence-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -4551,6 +4563,10 @@
     "toi-771-b-miri-eclipses": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
+    },
+    "toi-863-b": {
+      "at": "2026-12-16T20:22:07Z",
+      "sha": "ca36e1b"
     },
     "tootie-dec2014-c33": {
       "at": "2026-12-16T05:15:03Z",
@@ -5989,6 +6005,10 @@
     "gaia-dr4-fifteen-exoplanet-astrometric-orbits/rv-imaging-and-fov-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": {
+      "at": "2026-12-16T20:18:59Z",
+      "sha": "d3624ac"
     },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -7474,6 +7494,9 @@
     ],
     "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": [
       "findings/followups/gaia-dr4-extragalactic-lp-730-23/assets/g17-27-uves-sb2-refutation/figure.webp"
+    ],
+    "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": [
+      "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/hd-300315-disc-and-stripped-giant/figure.webp"
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
@@ -9311,6 +9334,7 @@
     "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi",
     "1798": "/gaia-bh5-metal-poor-label-wrong-distance",
     "1799": "/ngc1567-se-brightness-break",
+    "1800": "/jwst-miri-bd05-4868-ab-archival-reanalysis",
     "1801": "/roman-j033105-strong-lens-candidate",
     "1802": "/psr-j1904-0708-black-widow-counterpart",
     "1803": "/tic-97024806-six-detached-eclipsing-binaries",
@@ -9325,6 +9349,7 @@
     "1812": "/roman-lmc-wfi01-shallow-dips",
     "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
     "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
+    "1815": "/asteroid-10757-1990-sf3-binary-candidate",
     "1816": "/tic-651059545-eclipse-candidate",
     "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
     "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",
@@ -9469,8 +9494,11 @@
     "1959": "/elg-62-j203236#followup-epoch-orbit-rv-sets-and-luminous-pair",
     "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits",
     "1961": "/gaia-dr4-extragalactic-halo-bds",
+    "1962": "/tess-galah-ucac4-301-056063-roap",
     "1963": "/ap-col-gaia-dr4-jwst-1184",
-    "1964": "/lp-655-48-gaia-dr4-cold-giant"
+    "1964": "/lp-655-48-gaia-dr4-cold-giant",
+    "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant",
+    "1968": "/toi-863-b"
   },
   "verifications": {
     "jws059": [
