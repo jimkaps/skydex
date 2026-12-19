@@ -103,7 +103,7 @@ Computed: see the table. The three were chosen from 40 stars whose timing matche
 
 ## Left out
 - TIC 767309572 also fits Gaia's curve, but a star of similar brightness is 2 arcsec away, and Roberts 2026 found a signal for the same Gaia star (under TIC 349925862) without confirming it; it is not claimed.
-- TIC 339809752 fits equally well with a steady period change; not claimed.
+- TIC 339809752 fits equally well with a steady period change in TESS alone; not claimed here. Gaia DR4 epoch photometry later ruled out the steady period change; see the entry `tic-339809752-gaia-dr4-eclipse-timing`.
 
 ## Open questions
 - No spectra separate the stars yet. Spectra showing the pair and the third star moving against each other would confirm or refute each system.
