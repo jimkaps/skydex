@@ -72,7 +72,7 @@ known_check:
   date: "2026-12-19"
   sources: ["Zenodo: files of 2,209 records from 1-19 December 2026, including zip and gzip contents and PDF text", "Skydex repository and open pull requests, by identifier", "Czavalinga et al. 2023", "Kostov et al. 2025, by TIC", "VizieR catalogues of variable stars, by position", "GitHub code search", "OpenAlex and arXiv"]
   result: "No earlier report of a third body or of eclipse timing changes found. The star is an eclipsing binary in Gaia DR3 (Mowlavi et al. 2023), VSX (ASASSN-V J185641.53+155107.9, EA, 1.3049 d) and the ATLAS variables; Gaia DR4 published its eclipse period, a 1,488 d velocity orbit, a 1,441 d astrometric orbit and an SB1 solution at the eclipse period. It appears in input lists of Roberts 2026 (Zenodo 25149326) but not among that work's tested systems or candidates, and in a Gaia DR4 table of astrometric inclinations (Zenodo 25208722). SIMBAD was unavailable on the day of the check. Zenodo files over 150 MB were not read."
-reported_to: "Zenodo doi:10.5281/zenodo.25419566 (2026-12-19, not peer reviewed)"
+reported_to: "Zenodo doi:10.5281/zenodo.25419566 (2026-12-19, not peer reviewed); predicted eclipse times 2027-2028: Zenodo doi:10.5281/zenodo.25445862 (2026-12-20)"
 ---
 
 ## Evidence
@@ -99,6 +99,7 @@ Computed: see Evidence. The star was selected from 40 whose TESS timing matched 
 - TIC 207959642 also has a strong timing change in TESS and Gaia, but in the combined data its best phase is 299 days from Gaia's (uncertainty 37 days); it is not claimed.
 
 ## Open questions
+- Predicted eclipse times, published before the data (Zenodo doi:10.5281/zenodo.25445862, 2026-12-20): every primary eclipse of 2027-2028, from the third-star model fitted to the TESS and Gaia eclipse times, with uncertainties checked by a hold-out test and multiplied by 1.5. In TESS sectors 119 (mid-2027) and 132 (mid-2028) the third-star and constant-period predictions differ by only 7.4 and 6.3 min (0.9 and 0.8 sigma), so no decisive TESS test comes before 2029; ground observers can use the full list (G 13.0, eclipses 0.27 mag deep in Gaia G).
 - No spectra separate the stars yet. Spectra showing the eclipsing pair moving against a third star with a four-year period would confirm it.
 - No professional astronomer has checked this. The search, analysis and text were produced by Claude (Anthropic) at the author's direction.
 
