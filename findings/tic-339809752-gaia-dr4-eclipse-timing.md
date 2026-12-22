@@ -1,7 +1,7 @@
 ---
 id: tic-339809752-gaia-dr4-eclipse-timing
 name: "TIC 339809752: eclipse timing over 2014 to 2024 follows a four-year Gaia DR4 orbit"
-short_description: "A 1.3-day eclipsing pair whose eclipses run early and late with a Gaia orbit of about four years, seen in both TESS and Gaia's own photometry"
+short_description: "A 1.3-day eclipsing pair whose eclipses shift early and late on a four-year Gaia DR4 orbit in TESS and Gaia data"
 claim: "The primary eclipses of the 1.305-day eclipsing binary TIC 339809752, measured in TESS (2021 to 2024) and in Gaia DR4 epoch photometry (2014 to 2020), follow the light-time curve of its 1,488-day Gaia DR4 radial-velocity orbit, whose phase was not fitted; a steadily changing period is ruled out, so the pair is probably the inner pair of a triple star."
 claim_type: link
 uat:
